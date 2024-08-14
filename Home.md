@@ -112,3 +112,21 @@
    - **Description:** Displays all Docker images that are available locally on your machine.
    - **Screenshot:**
      ![image](https://github.com/user-attachments/assets/666f744a-c9a2-4179-b168-c2db5207450d)
+
+
+Check Docker Status
+sudo systemctl status docker
+![Screenshot from 2024-08-14 20-31-31](https://github.com/user-attachments/assets/a63478be-de44-45ef-bb23-924296bfbe92)
+
+docker ps
+
+![image](https://github.com/user-attachments/assets/8cc1238d-5ec5-44d1-99a8-13e44a64ba68)
+
+docker ps -a
+
+![image](https://github.com/user-attachments/assets/d914bee7-29e9-4a85-83a0-42c52b7320d8)
+docker start
+
+docker restart 
+
+
